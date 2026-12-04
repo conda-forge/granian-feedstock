@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.8.9"
+  version: "2.8.10"
   cargo_wrapper: cargo-auditable-wrapper.${{ "bat" if win else "sh" }}
   summary: A Rust HTTP server for Python applications
 
@@ -12,7 +12,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/granian/granian-${{ version }}.tar.gz
-  sha256: fb5af2059bc43b9d3ad875eabf987d1fbbcfedfc40f676d65b0a0cdb4cf9319f
+  sha256: 18107b45703806c3976afb0099ccd0fff079c3510be34b85e2e90d2e16953863
 
 build:
   number: 0
